@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cutwright"
+  short_description: "独立审片、音画选段、Resolve 粗剪与修订，按实际入剪区间做收官复盘"
+  default_prompt: "用 $cutwright 独立看完这批素材，先留存你的意见，让我看完原片再聊。"

@@ -1,0 +1,18 @@
+{
+  "project_id":"demo-project", "timeline":"Draw v01", "fps":24, "start_tc":"01:00:00:00",
+  "intent":"The viewer learns the result only once the ticket turns over.",
+  "sources":{
+    "wait-1":{"uid":"clip-1","fps":24,"frames":96,"start_tc":"09:00:00:00","verified":{"picture":[[12,60]],"audio":[[12,66]]}},
+    "turn-1":{"uid":"clip-2","fps":24,"frames":96,"start_tc":"10:00:00:00","verified":{"picture":[[24,72]],"audio":[[12,72]]}},
+    "voice-1":{"uid":"clip-3","fps":24,"frames":48,"start_tc":"00:00:00:00","verified":{"audio":[[0,24]]}}
+  },
+  "edits":[
+    {"id":"wait","source":"wait-1","track":"V1","src":[12,60],"at":0},
+    {"id":"flip","source":"turn-1","track":"V1","src":[24,72],"at":48},
+    {"id":"rustle","source":"wait-1","track":"A1","src":[12,66],"at":0,"sync":"wait"},
+    {"id":"room","source":"turn-1","track":"A2","src":[12,72],"at":36,"sync":"flip"},
+    {"id":"call","source":"voice-1","track":"A3","src":[0,24],"at":48}
+  ],
+  "keep":["wait","rustle"],
+  "cues":[{"source":"voice-1","src":[0,24],"picture":"flip","frame":24}]
+}
