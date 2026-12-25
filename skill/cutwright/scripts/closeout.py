@@ -61,7 +61,7 @@ def facts(doc):
 
 def identify(record, inspection, spec):
     fields(spec, "project project_id base_id base_sha256 bindings",
-           ("facts", "measurements", "work", "production"))
+           ("facts", "measurements", "work", "production", "mix"))
     fields(inspection, "status snapshot base_sha256")
     snap = inspection["snapshot"]
     require(isinstance(snap, dict), "missing timeline data")
@@ -73,6 +73,12 @@ def identify(record, inspection, spec):
             snap["base_id"] == label(spec["base_id"]), "wrong project or timeline")
     require(tc_frames(snap["start_tc"], rate(snap["fps"])) == snap["origin"],
             "timeline clock mismatch")
+    if "mix" in spec:
+        mix = spec["mix"]
+        require(mix["status"] == "DIFF_CHECKED" and mix["errors"] == []
+                and mix["timeline_sha256"] == inspection["base_sha256"]
+                and all(type(mix["master"][k]) in (float,int) and math.isfinite(mix["master"][k])
+                        for k in ("lufs","lra","dbtp")), "missing or stale mix check")
     sources = {take["source"]: take for take in batch["takes"]}
     bindings = spec["bindings"]
     require(isinstance(bindings, dict) and bindings.keys() <= sources.keys(), "unknown take")

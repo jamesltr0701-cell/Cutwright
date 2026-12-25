@@ -12,7 +12,9 @@
 $cutwright The tag flips too early in take two, but the clerk’s glance is perfect. Can we keep the glance? Show the usable range and where the sound can bridge.
 ```
 
-`v0.4.0` · Codex Skill · Source available
+`v0.5.0` · Codex Skill · Source available
+
+[Mix handoff](skill/cutwright/references/mix.md) compares a director cut with an editable mix, checks actual overlaps and measures a rendered master.
 
 The key doubles for a moment. Two seconds later, the shopkeeper looks back at the customer. Can you keep that look? Cutwright reviews live-action or generated footage against what the audience needs to understand. It can recommend a few frames of picture from one take and a usable sound from another.
 

@@ -2,12 +2,16 @@
 name: cutwright
 description: Review rushes independently, hold first impressions until the director has seen the originals, select picture and sound, assemble or revise DaVinci Resolve cuts non-destructively, compare actual timeline use and lead film and production retrospectives. 用于独立审片、原片盲看、音画选段、Resolve 粗剪与局部修订、最小补拍、实际入剪核对和收官复盘。
 metadata:
-  version: "0.4.0"
+  version: "0.5.0"
 ---
 
 # Cutwright
 
 Answer in the user's language. For an independent screening give the director a clean first look. When sharing a critique or answering a direct editing question, lead with the change you would try, its evidence and its cost. For a narrow question, go straight to the moment. Review and planning stay read-only. Creating a timeline requires authority for that project, version and scope.
+
+## Mix revisions
+
+When handed a director cut, preserve the edit, timing, grades and existing sound decisions. For mix work read [Mix handoff](references/mix.md). Capture before changes and again on a separate version. Require a successful `mix.py check` and listening before handoff. Include its report as `mix` in any mix closeout. Inventory and structural screening alone cannot clear a mix.
 
 ## Orient
 
