@@ -231,7 +231,10 @@ def main():
     candidate = load(args.candidate)
     report = audit(candidate, args.sync, load(args.base), args.effects, args.ffmpeg)
     t = candidate["timeline"]
+    from turnover import checksum
+    report["master_sha256"] = checksum(args.master)
     report["master"] = measure(args.ffmpeg, args.master, t["duration"]/float(rate(t["fps"])))
+    require(checksum(args.master) == report["master_sha256"], "master changed during measurement")
     if report["master"]["dbtp"] > args.ceiling:
         report["errors"].append("true_peak_above_ceiling")
         report["status"] = "HOLD"

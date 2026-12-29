@@ -6,13 +6,15 @@
 
 > Find the performance worth keeping, build a rough cut in DaVinci Resolve and see what still needs to be shot.
 
+[Timeline handoff](skill/cutwright/references/turnover.md) checks the named cut, originals and rendered master before returning usage evidence to production.
+
 ## Try a scene
 
 ```text
 $cutwright The tag flips too early in take two, but the clerk’s glance is perfect. Can we keep the glance? Show the usable range and where the sound can bridge.
 ```
 
-`v0.5.0` · Codex Skill · Source available
+`v0.6.0` · Codex Skill · Source available
 
 [Mix handoff](skill/cutwright/references/mix.md) compares a director cut with an editable mix, checks actual overlaps and measures a rendered master.
 

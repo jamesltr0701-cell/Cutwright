@@ -6,13 +6,15 @@
 
 > 留住值得看的表演，在 DaVinci Resolve 里搭出粗剪，回看后再判断还缺哪一镜。
 
+[时间线回流](skill/cutwright/references/turnover.md)核对指定版本、原片和实际导出，向统筹分别交回选用、启用片段、停用备份与混音证据。
+
 ## 试一场戏
 
 ```text
 $cutwright 第二条钥匙牌翻早了，但前台那一眼很好。能保住吗？给我可用区间和声音能跨过去的切点。
 ```
 
-`v0.5.0` · Codex Skill · 源码可查
+`v0.6.0` · Codex Skill · 源码可查
 
 [导演剪辑与混音交接](skill/cutwright/references/mix.md)逐项比对导演版和混音版，查直连接缝、分轨与实际交付文件。
 
